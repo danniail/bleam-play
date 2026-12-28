@@ -1,0 +1,21 @@
+{
+  "name": "BLAME!　无图之域",
+  "short_name": "无图之域",
+  "id": "/bleam-play/",
+  "start_url": "/bleam-play/",
+  "scope": "/bleam-play/",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "从零号泊位出发，穿过六座阶域，寻找人类的真序列。",
+  "lang": "zh-Hans",
+  "theme_color": "#090c0d",
+  "background_color": "#090c0d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "safe-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "雾亥 · 造型检视", "url": "/bleam-play/figure.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
