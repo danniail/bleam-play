@@ -1,27 +1,106 @@
 // Generated per release. Scope is restricted to /bleam-play/. Never cache
 // saves, unknown URLs, other games or arbitrary fetches from the browser.
 const family='bleam-play::';
-const name=family+'30416f4e93ba4bd5fcb823';
-const files=[{"url":"/bleam-play/assets/audio-tkEDuhdB.js","digest":"6e7eb0d19d2781abed009ef475277568cc712bcc46756d1b297fb5b115b5bf3f"},{"url":"/bleam-play/assets/campaign-D8lbSxIE.js","digest":"7e318eb03bcdbd64f004b93a613f74263b7acb0f98444e8a067e3ba515cd9ffa"},{"url":"/bleam-play/assets/campaign-H4St6ceC.css","digest":"bdaa8f22a3409d149353cefa04c1ed6481c0ed3035a7a59b947aa19307cde997"},{"url":"/bleam-play/assets/cleft-CL7jIH8W.webp","digest":"8c30b1d5402867da585df2d1ab1f107ceac0c8de26b4c33692faab2ed321faf7"},{"url":"/bleam-play/assets/deep-CpzNoefd.webp","digest":"506ad6abf97d37e634634b1727f8c847d5770f49634b76d30441b875252b4499"},{"url":"/bleam-play/assets/figure-DisNyEzL.js","digest":"a2186d21870791ec574f13f4c6a8817b2cfd0ccfa1779ecfcb2090ce760c557c"},{"url":"/bleam-play/assets/figure-oONDFccR.css","digest":"a1bbf4f05d6ec89591db7bb2f42be365dcb7cac82f52a96c692b256e1c59c837"},{"url":"/bleam-play/assets/kiln-CTkDjKlp.webp","digest":"b4723b4ec6400fcccd607accd2fea344fc7627f5d46319cf63e904bd82748970"},{"url":"/bleam-play/assets/lesson-C4aZyLgt.webp","digest":"3f844f3bc696a51bde3945b65bc7cf59bc6d7c499950d9e092506ebf431717e4"},{"url":"/bleam-play/assets/locale-6WLwfK0N.js","digest":"c334deeb0514ad1133be12b2eefd278b0ba1f746a473ac65a03bed906a1c9649"},{"url":"/bleam-play/assets/mark-BkBjPhjc.svg","digest":"9a6303e76b99bc91bf5f0cacc7efca654f3993df1f2af0aaaa82c0e796ed0091"},{"url":"/bleam-play/assets/rookery-DIp-1WpU.webp","digest":"c78471522bfbc598f9e9e332321f29fb2255256ef5374246fb49c9c989344ad4"},{"url":"/bleam-play/assets/spine-D1K4AVah.webp","digest":"fdae70ba49bdd5332130c62f1b79626e912171a77a6401bdf05fd9e8d266e599"},{"url":"/bleam-play/assets/tenements-CcvEHJWr.webp","digest":"dfab5db52f0f862935631121854a55de34361daf264b5da208f7f0dedf29d789"},{"url":"/bleam-play/assets/three.module-DwSJD7Oa.js","digest":"baca92fe4f59e42bbec2906a755643fcdd343d075a9111cc5590a0acf698c80e"},{"url":"/bleam-play/assets/vault-CmKLDXd8.webp","digest":"d023a810cd4b2584b4caea0642f32b51c232a44c2e64dfa4a08012cb1f76bdba"},{"url":"/bleam-play/assets/waterworks-DBzdF-JW.webp","digest":"e4f1ab81aec3a95d7bdd010bbdfd8c7dc9838f5c5c78d13b0d5ee3ccf2f2bf71"},{"url":"/bleam-play/assets/well-DN_d2KXF.webp","digest":"a41ea70d29fefedff35e245b281840a749e495a42c1362993133a1aa213ca249"},{"url":"/bleam-play/app.webmanifest","digest":"d42db1b58c3ce272be9a3ac4c0c3ba6c496a95eb24f9685b851ce11221ea7763"},{"url":"/bleam-play/campaign/blocks.worker-DaSjFe3t.js","digest":"5cd54d866045e0c76be61c132a7f7b50a0df9d3c1ce4c624e48200d5ce5af23b"},{"url":"/bleam-play/figure.html","digest":"c86804f3007f7663b42fad056633fb82c4cdb24d975c4dee4c92f7cbc70d66cd"},{"url":"/bleam-play/icon-192.png","digest":"a48a6e966e77f522925637bc3347b3198e5549214ec5fcba5f3b291f31411fe1"},{"url":"/bleam-play/icon-512.png","digest":"abfce57807fdc60b97372a5f2e2b589ffab6c3128e3a9af9da48b9f949fff32f"},{"url":"/bleam-play/index.html","digest":"cd5ab875f1cfd4992d3d4c4b28b6b15dc2867c66773df939915d2b799301e51b"},{"url":"/bleam-play/safe-512.png","digest":"fb239877855b4359df0c561f3e14970032c674e4a26daadc38cd7ad94024c41f"},{"url":"/bleam-play/start.html","digest":"cd5ab875f1cfd4992d3d4c4b28b6b15dc2867c66773df939915d2b799301e51b"},{"url":"/bleam-play/credits.html","digest":"8e221a558ed3bf2507504c5787f211179b1ca9f52ec5f427fe625c5626f113ee"}];
+const name=family+'ab7046c540e5463f7cd660';
+const files=[{"url":"/bleam-play/assets/audio-tkEDuhdB.js","digest":"6e7eb0d19d2781abed009ef475277568cc712bcc46756d1b297fb5b115b5bf3f","bytes":881662},{"url":"/bleam-play/assets/campaign-C9mA0Ldb.css","digest":"67e6d8636dd54d5d06b2f8dffe8ea5b90b319eaabe336502855fc7da787066a7","bytes":61337},{"url":"/bleam-play/assets/campaign-d1iCRvy7.js","digest":"aa2da83ea5a141ff684ecb7b08bf03fe376d7915ee2b443ad6364335a757c6ce","bytes":1739449},{"url":"/bleam-play/assets/cleft-CL7jIH8W.webp","digest":"8c30b1d5402867da585df2d1ab1f107ceac0c8de26b4c33692faab2ed321faf7","bytes":19236},{"url":"/bleam-play/assets/deep-CpzNoefd.webp","digest":"506ad6abf97d37e634634b1727f8c847d5770f49634b76d30441b875252b4499","bytes":15222},{"url":"/bleam-play/assets/figure-FdJAsNw2.js","digest":"80a9701184af4610d1287d9445ca6668b1646190bb49ac0bbabba33f796725b6","bytes":17946},{"url":"/bleam-play/assets/figure-oONDFccR.css","digest":"a1bbf4f05d6ec89591db7bb2f42be365dcb7cac82f52a96c692b256e1c59c837","bytes":6917},{"url":"/bleam-play/assets/kiln-CTkDjKlp.webp","digest":"b4723b4ec6400fcccd607accd2fea344fc7627f5d46319cf63e904bd82748970","bytes":28550},{"url":"/bleam-play/assets/lesson-C4aZyLgt.webp","digest":"3f844f3bc696a51bde3945b65bc7cf59bc6d7c499950d9e092506ebf431717e4","bytes":21380},{"url":"/bleam-play/assets/locale-Bkd_Oz0N.js","digest":"790e654d21e5963de885c93aa26c66e9ea1f13863df386898daabe1df06cac8f","bytes":926432},{"url":"/bleam-play/assets/mark-BkBjPhjc.svg","digest":"9a6303e76b99bc91bf5f0cacc7efca654f3993df1f2af0aaaa82c0e796ed0091","bytes":208},{"url":"/bleam-play/assets/rookery-DIp-1WpU.webp","digest":"c78471522bfbc598f9e9e332321f29fb2255256ef5374246fb49c9c989344ad4","bytes":24218},{"url":"/bleam-play/assets/spine-D1K4AVah.webp","digest":"fdae70ba49bdd5332130c62f1b79626e912171a77a6401bdf05fd9e8d266e599","bytes":31182},{"url":"/bleam-play/assets/tenements-CcvEHJWr.webp","digest":"dfab5db52f0f862935631121854a55de34361daf264b5da208f7f0dedf29d789","bytes":23644},{"url":"/bleam-play/assets/three.module-DwSJD7Oa.js","digest":"baca92fe4f59e42bbec2906a755643fcdd343d075a9111cc5590a0acf698c80e","bytes":610568},{"url":"/bleam-play/assets/vault-CmKLDXd8.webp","digest":"d023a810cd4b2584b4caea0642f32b51c232a44c2e64dfa4a08012cb1f76bdba","bytes":14858},{"url":"/bleam-play/assets/waterworks-DBzdF-JW.webp","digest":"e4f1ab81aec3a95d7bdd010bbdfd8c7dc9838f5c5c78d13b0d5ee3ccf2f2bf71","bytes":18784},{"url":"/bleam-play/assets/well-DN_d2KXF.webp","digest":"a41ea70d29fefedff35e245b281840a749e495a42c1362993133a1aa213ca249","bytes":27112},{"url":"/bleam-play/app.webmanifest","digest":"d42db1b58c3ce272be9a3ac4c0c3ba6c496a95eb24f9685b851ce11221ea7763","bytes":825},{"url":"/bleam-play/campaign/blocks.worker-DaSjFe3t.js","digest":"5cd54d866045e0c76be61c132a7f7b50a0df9d3c1ce4c624e48200d5ce5af23b","bytes":335563},{"url":"/bleam-play/figure.html","digest":"09de13659baa7556b2b6b6b52e69f46a2bb3cfcb09bdcba5afe43614357f1847","bytes":4322},{"url":"/bleam-play/icon-192.png","digest":"a48a6e966e77f522925637bc3347b3198e5549214ec5fcba5f3b291f31411fe1","bytes":599},{"url":"/bleam-play/icon-512.png","digest":"abfce57807fdc60b97372a5f2e2b589ffab6c3128e3a9af9da48b9f949fff32f","bytes":2972},{"url":"/bleam-play/index.html","digest":"8b4658d1b3c79d4a209b65a33ce0ee33a265a78478457922d3ed10e1dbdc9874","bytes":2226},{"url":"/bleam-play/safe-512.png","digest":"fb239877855b4359df0c561f3e14970032c674e4a26daadc38cd7ad94024c41f","bytes":2517},{"url":"/bleam-play/start.html","digest":"8b4658d1b3c79d4a209b65a33ce0ee33a265a78478457922d3ed10e1dbdc9874","bytes":2226},{"url":"/bleam-play/credits.html","digest":"8e221a558ed3bf2507504c5787f211179b1ca9f52ec5f427fe625c5626f113ee","bytes":4153}];
 const list=new Set(files.map(f=>f.url));
 const entry='/bleam-play/index.html';
-const gamePaths=new Set(['/bleam-play/',entry,'/bleam-play/start.html']);
-const digest=async response=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await response.arrayBuffer()))).map(n=>n.toString(16).padStart(2,'0')).join('');
+const gamePaths=new Set(['/bleam-play/',entry,'/bleam-play/start.html','/bleam-play/update.html']);
+const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
+const digest=async response=>hash(await response.arrayBuffer());
+
+// Installation runs before there is a waiting version to offer. A tab
+// that attaches partway through receives the last measured snapshot.
+let latest,reported=0;
+const observers=new Map();
+function subscribe(client){
+  if(!gameWindow(client)||!client.postMessage)return;
+  observers.set(client.id,client);
+  if(latest)client.postMessage(latest);
+}
+function progress(phase,done,total,force=false){
+  const previous=latest;
+  latest={type:'campaign:progress',phase,done,total};
+  if(!force&&previous?.phase===phase&&done<total&&Date.now()-reported<80)return;
+  reported=Date.now();
+  for(const [id,client] of observers){
+    try{client.postMessage(latest);}catch{observers.delete(id);}
+  }
+}
+
+// Only reuse bytes from this game's own cache, at the exact URL and
+// after comparison with the new manifest. Never change the active shelf.
+async function reuse(file,keys){
+  for(const cacheName of keys){
+    try{
+      const response=await caches.match(file.url,{cacheName});
+      if(response?.ok&&await digest(response.clone())===file.digest)return response;
+    }catch{ /* Corrupt or evicted data must be fetched again. */ }
+  }
+}
+async function download(file,advance,firstVisit){
+  // Hashed assets may already have loaded with the page on a first visit.
+  const immutable=/\-[\w-]{8,}\.[\w]+$/.test(file.url);
+  const options={cache:firstVisit&&immutable?'default':'reload',redirect:'error',signal:AbortSignal.timeout(120000)};
+  const response=await fetch(file.url,options);
+  if(!response.ok)throw Error('Incomplete campaign release '+file.url);
+  // These are decoded bytes. HTTP Content-Length can describe a compressed
+  // body instead, so use the sizes recorded by the packager.
+  const copy=response.clone();
+  const bytes=new Uint8Array(file.bytes);
+  let offset=0;
+  if(copy.body){
+    const reader=copy.body.getReader();
+    for(;;){
+      const {done,value}=await reader.read();
+      if(done)break;
+      if(offset+value.length>bytes.length)throw Error('Incomplete campaign release '+file.url);
+      bytes.set(value,offset);offset+=value.length;advance(value.length);
+    }
+  }
+  if(offset!==file.bytes||await hash(bytes)!==file.digest)throw Error('Incomplete campaign release '+file.url);
+  return response;
+}
+async function install(){
+  const old=(await caches.keys()).filter(k=>k.startsWith(family)&&k!==name);
+  const pages=new Map();
+  let count=0;
+  progress('reuse',0,files.length);
+  await Promise.all(files.map(async file=>{
+    const saved=await reuse(file,old);
+    if(saved)pages.set(file.url,saved);
+    progress('reuse',++count,files.length);
+  }));
+  const missing=files.filter(f=>!pages.has(f.url));
+  const total=missing.reduce((sum,f)=>sum+f.bytes,0);
+  let received=0;
+  if(total)progress('download',0,total);
+  const advance=n=>{received+=n;progress('download',received,total,received===n);};
+  await Promise.all(missing.map(async file=>{
+    pages.set(file.url,await download(file,advance,!old.length));
+  }));
+  const fresh=!await caches.has(name);
+  const shelf=await caches.open(name);
+  let written=0;
+  progress('store',0,files.length);
+  try{
+    const writes=await Promise.allSettled(files.map(async f=>{
+      await shelf.put(f.url,pages.get(f.url));
+      progress('store',++written,files.length);
+    }));
+    const failure=writes.find(w=>w.status==='rejected');
+    if(failure)throw failure.reason;
+  }catch(error){
+    if(fresh)await caches.delete(name);
+    throw error;
+  }
+}
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
-    const pages=await Promise.all(files.map(async({url,digest:expected})=>{
-      const response=await fetch(url,{cache:'reload',redirect:'error'});
-      if(!response.ok||await digest(response.clone())!==expected)throw Error('Incomplete campaign release '+url);
-      return [url,response];
-    }));
-    const fresh=!await caches.has(name);
-    const shelf=await caches.open(name);
     try{
-      await Promise.all(pages.map(([path,response])=>shelf.put(path,response)));
-    }catch(error){
-      if(fresh)await caches.delete(name);
-      throw error;
-    }
+      for(const tab of await self.clients.matchAll({type:'window',includeUncontrolled:true}))subscribe(tab);
+      await install();
+    }finally{observers.clear();}
   })());
 });
 self.addEventListener('activate',event=>{
@@ -51,7 +130,7 @@ self.addEventListener('fetch',event=>{
 
 // Read the label from this exact release, including while it is waiting.
 // Never use the network, the active page's build time or a different cache.
-async function release(checkAll=false){
+async function release(checkAll=false,onCheck){
   const state={name,count:0,ready:false,version:''};
   if(!await caches.has(name))return state;
   const shelf=await caches.open(name);
@@ -60,9 +139,11 @@ async function release(checkAll=false){
   const urls=new Set(keys.map(k=>k.url));
   if(keys.length!==list.size||files.some(f=>!urls.has(new URL(f.url,location.origin).href)))return state;
   const checks=checkAll?files:files.filter(f=>f.url===entry);
+  let checked=0;
   const valid=await Promise.all(checks.map(async f=>{
     const response=await shelf.match(f.url);
     if(!response?.ok||await digest(response.clone())!==f.digest)return false;
+    onCheck?.(++checked,checks.length);
     if(f.url===entry){
       const html=await response.text();
       state.version=html.match(/<meta\s+name="campaign-version"\s+content="(v\d{4}\.\d{2}\.\d{2}\.\d{6})"\s*\/?>/)?.[1]??'';
@@ -82,9 +163,9 @@ function waiting(){
   const pending=self.registration.waiting;
   return !!pending&&(!self.serviceWorker||pending===self.serviceWorker);
 }
-async function apply(source,target,deadline){
+async function apply(source,target,deadline,onCheck){
   if(target!==name||!gameWindow(source)||!waiting())return 'invalid';
-  if(!(await release(true)).ready)return 'invalid';
+  if(!(await release(true,onCheck)).ready)return 'invalid';
   // Include newly opened pages and the figure viewer. A dedicated geometry
   // worker is part of the requesting game, not a second player window.
   const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true});
@@ -97,11 +178,17 @@ async function apply(source,target,deadline){
   return 'ok';
 }
 self.addEventListener('message',event=>{
+  if(event.data==='campaign:progress'){
+    if(self.registration.installing===self.serviceWorker)subscribe(event.source);
+    return;
+  }
   const port=event.ports[0];
   if(!port)return;
   if(event.data==='campaign:state'){
     event.waitUntil(release().catch(()=>({name,count:0,ready:false,version:''})).then(state=>port.postMessage(state)));
   }else if(event.data?.type==='campaign:apply'){
-    event.waitUntil(apply(event.source,event.data.name,event.data.deadline).catch(()=>'invalid').then(result=>port.postMessage({result})));
+    // Older clients expect a single, final reply on this port.
+    const onCheck=event.data.progress===true?(done,total)=>port.postMessage({phase:'verify',done,total}):undefined;
+    event.waitUntil(apply(event.source,event.data.name,event.data.deadline,onCheck).catch(()=>'invalid').then(result=>port.postMessage({result})));
   }
 });
